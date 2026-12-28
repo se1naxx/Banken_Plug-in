@@ -1,0 +1,21 @@
+# 番犬プラグインの Windows ビルド。build.sh は、DLL を作ってから試験も動かす
+name: Build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build-windows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: clang と lld を入れる
+        run: sudo apt-get update && sudo apt-get install -y clang lld llvm
+      - name: ルナ
+        run: OUT="$GITHUB_WORKSPACE/dist/plugins" sh plugins/luna/build.sh
+      - name: できたものを残す
+        uses: actions/upload-artifact@v4
+        with:
+          name: banken-plugins-windows
+          path: dist

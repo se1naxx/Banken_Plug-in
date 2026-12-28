@@ -1,0 +1,26 @@
+LIBRARY user32.dll
+EXPORTS
+RegisterClassExW
+UnregisterClassW
+CreateWindowExW
+DefWindowProcW
+DestroyWindow
+ShowWindow
+SetForegroundWindow
+UpdateWindow
+GetMessageW
+TranslateMessage
+DispatchMessageW
+PostQuitMessage
+PostMessageW
+InvalidateRect
+AdjustWindowRectEx
+LoadCursorW
+BeginPaint
+EndPaint
+DrawTextW
+SetTimer
+KillTimer
+SetCapture
+ReleaseCapture
+GetAsyncKeyState

@@ -1,0 +1,12 @@
+LIBRARY gdi32.dll
+EXPORTS
+CreateFontW
+SelectObject
+DeleteObject
+SetBkMode
+SetTextColor
+CreateCompatibleDC
+DeleteDC
+CreateDIBSection
+BitBlt
+GdiFlush

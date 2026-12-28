@@ -1,0 +1,12 @@
+# ROM・セーブ・ステートは入れない / no ROMs, saves or states
+*.gb
+*.gbc
+*.sgb
+*.sav
+*.st
+*.state
+*.map
+*.bin
+dist/
+*.dll
+*.lib
