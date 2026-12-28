@@ -4,7 +4,7 @@
 Small guard dogs that only look. *Banken* (番犬) is Japanese for "guard dog".
 
 **個人制作です。公式のプラグイン集には入っていません。**
-MusashiGB で動きます。ゲームを作る人、調べる人のための道具です。
+**MusashiGB 0.9.1 から**動きます。ゲームを作る人、調べる人のための道具です。
 
 作者：**Se1naxX**　使う条件：[MIT](LICENSE)（このレポジトリにあるもの）
 
@@ -30,7 +30,7 @@ MusashiGB で動きます。ゲームを作る人、調べる人のための道�
 ---
 
 **A personal side project. It is not part of the official plugin collection.**
-Works with MusashiGB. Made for people who write or study Game Boy software.
+Needs **MusashiGB 0.9.1 or later**. Made for people who write or study Game Boy software.
 
 Author: **Se1naxX**. License: [MIT](LICENSE) (for what is in this repository).
 

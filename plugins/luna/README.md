@@ -11,6 +11,8 @@
 
 ## 使い方
 
+**MusashiGB 0.9.1 から**使えます。
+
 1. `tool_luna.dll` を、MusashiGB の `plugins` フォルダに入れる
 2. ゲームを開いて、メニューから「ルナ」を開く
 3. おかしいと思ったら「止めて見る」。窓だけが止まり、ゲームは動いたままです
@@ -79,6 +81,7 @@ lunA is a sighthound. She has sharp eyes, so she keeps watch over the maps and t
 
 lunA shows the tiles and maps behind the screen, marks what changed, and lets you step back through past frames.
 
+- Needs MusashiGB 0.9.1 or later.
 - Put `tool_luna.dll` in the `plugins` folder of MusashiGB, open a game, then open lunA from the menu.
 - Keys: left/right step one frame, up/down jump between marks, space freezes the view. The game keeps running.
 - Marks use a color opposite to the picture behind them (or orange), and can blink slowly. Thick means unusual, thin means changed.
